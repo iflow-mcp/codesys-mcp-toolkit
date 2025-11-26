@@ -1,5 +1,5 @@
 {
-  "name": "@codesys/mcp-toolkit",
+  "name": "@iflow-mcp/codesys-mcp-toolkit",
   "version": "1.1.16",
   "description": "Model Context Protocol (MCP) server for CODESYS automation platform",
   "main": "dist/server.js",
